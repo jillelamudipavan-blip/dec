@@ -1,0 +1,10 @@
+{% extends "layout.njk" %}
+
+{% block content %}
+    {% if date %}
+        <div class="post-meta">{{ date }}</div>
+    {% endif %}
+    <article>
+        {{ content | safe }}
+    </article>
+{% endblock %}
